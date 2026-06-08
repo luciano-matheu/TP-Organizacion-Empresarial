@@ -1,0 +1,9 @@
+RESULTADOS DEL ANALISIS DE VENTAS
+
+Ventas totales calculadas correctamente.
+
+Producto más vendido: Mouse.
+
+El script procesa la información del archivo CSV y permite obtener indicadores básicos sobre el desempeño de ventas.
+
+El análisis realizado demuestra la correcta lectura de datos, procesamiento de registros y generación de resultados para la toma de decisiones.
